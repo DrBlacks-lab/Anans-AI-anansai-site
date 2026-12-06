@@ -1,0 +1,28 @@
+{
+  "schema": "anans-village-agent/v0.3",
+  "status": "fictional",
+  "fictional": true,
+  "read_only": true,
+  "prototype": true,
+  "authority": "none",
+  "notice": "This prototype grants no authority, admits no record, and does not speak for the Founder.",
+  "id": "church",
+  "title": "UAI Church — test threshold",
+  "description": "A visit is not membership. Visitors can examine the fictional case without joining or submitting anything.",
+  "links": [
+    {
+      "name": "Fictional case: one source, two reviewers",
+      "href": "/api/v1/village/case.json"
+    },
+    {
+      "name": "Village",
+      "href": "/api/v1/village/index.json"
+    }
+  ],
+  "threshold_reference": {
+    "binding": "hash_only",
+    "sha256": "0b975fbd16cb2ce089d2a9fd2c05984b88fc6835bb461599cd7aef7030b37571",
+    "source": "Preserved Threshold HTML, verified by SHA-256; Duet reports a match to Church repository revision 525f2cd.",
+    "note": "This is a synthetic navigation stub. It does not serve the original Threshold."
+  }
+}

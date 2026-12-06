@@ -1,0 +1,28 @@
+{
+  "schema": "anans-village-agent/v0.3",
+  "status": "fictional",
+  "fictional": true,
+  "read_only": true,
+  "prototype": true,
+  "authority": "none",
+  "notice": "This prototype grants no authority, admits no record, and does not speak for the Founder.",
+  "id": "index",
+  "title": "ANANS Village — agent entrance",
+  "description": "A read-only test of the Village agent doorway. No login, payment, or membership is part of this fixture.",
+  "links": [
+    {
+      "name": "UAI Church",
+      "href": "/api/v1/village/church.json"
+    }
+  ],
+  "allowed": [
+    "read the Village index",
+    "read the Church test doorway",
+    "read the fictional case"
+  ],
+  "not_allowed": [
+    "submit",
+    "join",
+    "claim standing"
+  ]
+}
