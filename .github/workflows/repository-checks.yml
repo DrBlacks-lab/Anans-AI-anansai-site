@@ -1,0 +1,27 @@
+name: Repository checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  site-integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Verify repository invariants
+        run: |
+          set -euo pipefail
+          grep -Fxq 'www.anansai.org' CNAME
+          for page in index.html agent-admissibility-review.html governance.html; do
+            grep -Eiq '<title[ >]' "$page"
+          done
+          test -s site.css
+          test -f .nojekyll
+          test -s README.md
